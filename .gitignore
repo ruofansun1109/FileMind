@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+# JavaScript and desktop bundles
+node_modules/
+dist/
+.build/
+build/
+release/
+*.exe
+*.spec
+*.log
+# Private state and local setup
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db
+preferences.json
+.impeccable/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

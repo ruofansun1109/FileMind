@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" fill="none">
+<defs>
+ <linearGradient id="back" x2=".1" y2="1"><stop stop-color="#80d9ff"/><stop offset=".16" stop-color="#30a7fa"/><stop offset=".5" stop-color="#0877e1"/><stop offset="1" stop-color="#1383ec"/></linearGradient>
+ <linearGradient id="paper" x2=".25" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#c6e1ff"/></linearGradient>
+ <linearGradient id="sky" x2=".05" y2="1"><stop stop-color="#76c1ff"/><stop offset="1" stop-color="#d8f0ff"/></linearGradient>
+ <linearGradient id="glass" x2=".12" y2="1"><stop stop-color="#bcf1ff"/><stop offset=".08" stop-color="#86dcff"/><stop offset=".56" stop-color="#46b2ff"/><stop offset="1" stop-color="#1986fa"/></linearGradient>
+ <linearGradient id="gleam" x2="1" y2=".25"><stop stop-color="#fff" stop-opacity=".48"/><stop offset=".36" stop-color="white" stop-opacity="0"/><stop offset=".86" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".37"/></linearGradient>
+ <linearGradient id="gold" x2=".1" y2="1"><stop stop-color="#ffe69c"/><stop offset=".7" stop-color="#ffb22f"/></linearGradient>
+ <linearGradient id="shimmer" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cff2ff"/></linearGradient>
+ <filter id="shadow" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+ <filter id="lift" x="-30%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#004cbb" flood-opacity=".23"/></filter>
+ <filter id="thin" x="-20%" y="-50%" width="150%" height="220%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#0a55bb" flood-opacity=".22"/></filter>
+</defs>
+<ellipse cx="161" cy="204" rx="102" ry="8" fill="#3298f8" fill-opacity=".26" filter="url(#shadow)"/>
+<ellipse cx="161" cy="201" rx="85" ry="4" fill="#0063cc" fill-opacity=".3" filter="url(#shadow)"/>
+<g filter="url(#lift)">
+ <path d="M58 76Q57 59 74 59H125C135 59 136 71 146 71H246Q261 71 260 86L253 183Q252 199 236 199H83Q67 199 66 183Z" fill="url(#back)" stroke="#45acf3"/>
+ <path d="M60 79Q60 62 74 62H124Q129 62 131 66H75Q63 66 60 79" fill="#caf7ff"/>
+ <g filter="url(#thin)" transform="rotate(-13 139 116)">
+  <rect x="92" y="39" width="101" height="105" rx="9" fill="url(#gold)" stroke="#fff1bb"/>
+  <path d="M103 53H155" stroke="#ffbc4d" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <g transform="rotate(-4 164 100)" filter="url(#thin)">
+  <rect x="116" y="24" width="91" height="121" rx="8" fill="url(#paper)" stroke="#d6e8ff"/>
+  <path d="M130 41H158" stroke="#378df3" stroke-width="6" stroke-linecap="round"/>
+  <path d="M130 56H192M130 66H180M130 76H187M130 86H158" stroke="#bacfe7" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <g transform="rotate(13 212 101)" filter="url(#thin)">
+  <rect x="167" y="48" width="84" height="89" rx="8" fill="#fff"/>
+  <rect x="173" y="54" width="72" height="69" rx="4" fill="url(#sky)"/>
+  <circle cx="225" cy="70" r="8" fill="#fff4c6"/>
+  <path d="M173 99L193 76Q195 74 198 77L227 106L245 88V121H173Z" fill="#68a1db"/>
+  <path d="M173 112L187 101Q192 97 196 100L205 105L226 83Q230 80 233 84L245 95V121H173Z" fill="#2763bb"/>
+ </g>
+ <path d="M53 107Q52 94 66 94H121Q130 94 137 101Q143 107 152 107H255Q269 107 267 122L258 186Q256 201 241 201H80Q64 201 62 186Z" fill="url(#glass)" stroke="#3ba9fc" stroke-width="1.2"/>
+ <path d="M54 107Q53 95 66 95H120Q130 95 136 102Q143 109 152 109H255Q268 109 266 122L257 186Q255 199 241 199H80Q65 199 63 186Z" fill="url(#gleam)" stroke="#d0f8ff" stroke-opacity=".74" stroke-width="1.8"/>
+ <path d="M54 108Q53 95 66 95H120Q130 95 136 102Q143 109 152 109H255Q268 109 266 122" stroke="#f5feff" stroke-width="2"/>
+ <path d="M157 126C160 126 159 141 168 147C173 151 181 151 181 154C181 157 169 156 163 165C159 171 160 179 157 179C154 179 155 169 149 162C143 156 133 157 133 154C133 151 145 151 151 143C155 137 154 126 157 126ZM181 119Q183 119 184 126Q185 130 192 131Q196 133 192 134Q184 135 183 143Q181 148 180 143Q179 136 172 134Q168 133 172 131Q180 130 181 119Z" fill="url(#shimmer)" filter="url(#thin)"/>
+</g>
+<path d="M53 27Q55 40 66 42Q55 44 53 57Q51 44 40 42Q51 40 53 27" fill="#5aabff"/>
+<path d="M32 65Q33 72 40 73Q33 74 32 81Q31 74 24 73Q31 72 32 65M273 40Q275 49 283 51Q275 53 273 62Q271 53 263 51Q271 49 273 40" fill="#a5d8ff"/>
+</svg>

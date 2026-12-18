@@ -1,0 +1,13 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="blue" x2=".25" y2="1"><stop stop-color="#77dcff"/><stop offset=".54" stop-color="#208bff"/><stop offset="1" stop-color="#0055d7"/></linearGradient>
+ <linearGradient id="sheet" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bcdeff"/></linearGradient>
+ <linearGradient id="front" x2="0" y2="1"><stop stop-color="#62cdff"/><stop offset="1" stop-color="#0686ff"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="98" height="98" rx="24" fill="url(#blue)"/>
+<path d="M14 33Q14 25 22 25H39Q42 25 45 28L50 33H78Q86 33 86 41V71Q86 79 78 79H22Q14 79 14 71Z" fill="#005abf" opacity=".87"/>
+<rect x="23" y="24" width="54" height="44" rx="5" fill="#9ce7ff" transform="rotate(-9 50 50)"/>
+<rect x="23" y="28" width="56" height="42" rx="4.5" fill="url(#sheet)" transform="rotate(7 50 50)"/>
+<path d="M11 45Q11 39 18 39H42C47 39 47 44 54 44H83Q90 44 89 51L86 72Q85 80 77 80H23Q15 80 14 72Z" fill="url(#front)" stroke="#a7eaff" stroke-width="1.4"/>
+<path d="M53 44Q55 58 69 60Q55 62 53 76Q51 62 37 60Q51 58 53 44M68 42Q69 49 76 50Q69 51 68 58Q67 51 60 50Q67 49 68 42" fill="#fff"/>
+</svg>

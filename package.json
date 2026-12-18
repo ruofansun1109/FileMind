@@ -1,0 +1,33 @@
+{
+  "name": "filemind",
+  "version": "0.1.0",
+  "description": "Preview, organize and rename local files on Windows with optional Ollama models.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruofansun1109/FileMind.git"
+  },
+  "scripts": {
+    "build": "tsc && vite build && node icon.mjs",
+    "test": "node tests/ui.mjs",
+    "lint": "tsc --noEmit"
+  },
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^0.545.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright-core": "^1.66.1",
+    "png-to-ico": "^3.0.2",
+    "typescript": "5.9",
+    "vite": "^6.4.1",
+    "vite-plugin-singlefile": "^2.3.0"
+  },
+  "private": true
+}
